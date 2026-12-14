@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Курсы и калькулятор — Языковой портал</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Языковой портал</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="courses.html" class="active">Курсы</a>
+        <a href="signup.html" class="btn btn-primary">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Курсы</h1>
+      <p class="subtitle">Выберите направление и рассчитайте стоимость обучения за месяц</p>
+
+      <div class="grid-4">
+        <div class="card course-card">
+          <img src="img/en.jpg" alt="Английский язык" class="course-img">
+          <h3>Английский язык</h3>
+          <p class="course-price">от 500 руб. / занятие</p>
+          <p class="course-desc">Разговорный и базовый английский для учёбы, работы и поездок.</p>
+          <a href="signup.html?course=1" class="btn btn-outline btn-block">Записаться</a>
+        </div>
+
+        <div class="card course-card">
+          <img src="img/cn.jpg" alt="Китайский язык" class="course-img">
+          <h3>Китайский язык</h3>
+          <p class="course-price">от 700 руб. / занятие</p>
+          <p class="course-desc">Постановка фонетики, базовые иероглифы и живая практика речи.</p>
+          <a href="signup.html?course=2" class="btn btn-outline btn-block">Записаться</a>
+        </div>
+
+        <div class="card course-card">
+          <img src="img/it.jpg" alt="Итальянский язык" class="course-img">
+          <h3>Итальянский язык</h3>
+          <p class="course-price">от 650 руб. / занятие</p>
+          <p class="course-desc">Итальянский для путешествий, общения и свободного чтения.</p>
+          <a href="signup.html?course=3" class="btn btn-outline btn-block">Записаться</a>
+        </div>
+
+        <div class="card course-card">
+          <img src="img/isp.jpg" alt="Испанский язык" class="course-img">
+          <h3>Испанский язык</h3>
+          <p class="course-price">от 600 руб. / занятие</p>
+          <p class="course-desc">Живой испанский с нуля с упором на разговорную практику.</p>
+          <a href="signup.html?course=4" class="btn btn-outline btn-block">Записаться</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Калькулятор стоимости</h2>
+      <div class="card calc-box" id="calc">
+        <div class="calc-row">
+          <label for="course-select">Курс</label>
+          <select id="course-select">
+            <option value="english">Английский язык</option>
+            <option value="chinese" selected>Китайский язык</option>
+            <option value="italian">Итальянский язык</option>
+            <option value="spanish">Испанский язык</option>
+          </select>
+        </div>
+
+        <div class="calc-row">
+          <span>Тариф</span>
+          <div class="tariff-group">
+            <label class="tariff-opt">
+              <input type="radio" name="tariff" value="economy">
+              <span>выгодный</span>
+            </label>
+            <label class="tariff-opt">
+              <input type="radio" name="tariff" value="comfort" checked>
+              <span>комфортный</span>
+            </label>
+            <label class="tariff-opt">
+              <input type="radio" name="tariff" value="intensive">
+              <span>усиленный</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="calc-row">
+          <label for="lessons-count">Количество занятий в месяц (от 8 до 15)</label>
+          <div class="stepper">
+            <button type="button" id="lessons-minus">−</button>
+            <input type="number" id="lessons-count" value="10" min="8" max="15">
+            <button type="button" id="lessons-plus">+</button>
+          </div>
+        </div>
+
+        <div class="calc-summary">
+          <div class="unit-info">
+            Цена одного занятия: <strong id="unit-price">760</strong> руб.
+          </div>
+          <div class="total-box">
+            <span>Итоговая сумма за месяц:</span>
+            <strong id="total-price">7 600</strong> руб.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>Языковой портал</strong>
+        <p>Школа иностранных языков</p>
+      </div>
+      <div>
+        <strong>Контакты</strong>
+        <p>Адрес: г. Москва, ул. Лесная, 12</p>
+        <p>Телефон: +7(495)-120-30-40</p>
+        <p>E-mail: hello@langportal.ru</p>
+      </div>
+      <div>
+        <strong>Навигация</strong>
+        <p><a href="index.html">Главная</a> · <a href="courses.html">Курсы</a></p>
+        <p><a href="signup.html">Записаться на урок</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
